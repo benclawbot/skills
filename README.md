@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/skills-banner.svg" alt="MiniMax Skills" width="100%" />
+</p>
+
 # MiniMax Skills
 
 [中文版](./README_zh.md)
