@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/skills-banner.svg" alt="MiniMax Skills" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="MiniMax Skills" width="100%" />
 </p>
 
 # MiniMax Skills
