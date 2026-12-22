@@ -1,0 +1,27 @@
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directory: "/skills/minimax-docx/scripts/dotnet"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      non-major:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+
+  - package-ecosystem: "pip"
+    directory: "/skills/gif-sticker-maker/references"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      non-major:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
